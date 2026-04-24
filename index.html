@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Day For You</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,400&family=Montserrat:wght@200;300;400&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- Audio Player -->
+    <audio id="bg-music" loop>
+        <source src="https://cdn.pixabay.com/audio/2022/05/27/audio_1808fbf07a.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="music-toggle" id="music-toggle">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-music"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
+    </div>
+
+    <!-- Envelope Intro -->
+    <div id="intro-screen">
+        <div class="envelope-wrapper" id="envelope-wrapper">
+            <div class="envelope">
+                <div class="envelope-flap">
+                    <div class="wax-seal"></div>
+                </div>
+                <div class="envelope-paper">
+                    <div class="paper-content">
+                        <h3>My Dearest</h3>
+                        <p>Open for a surprise...</p>
+                    </div>
+                </div>
+                <div class="envelope-front"></div>
+            </div>
+            <p class="tap-hint">Tap to Open</p>
+        </div>
+    </div>
+
+    <!-- Main Experience -->
+    <main id="main-content" class="hidden">
+        
+        <section class="hero-section slide-up">
+            <div class="hero-image-arch">
+                <img src="Images/couple.jpeg" alt="My Love" loading="lazy">
+            </div>
+            <div class="hero-content">
+                <h1 class="elegant-title">Happy Birthday</h1>
+                <p class="elegant-subtitle">Celebrating the most amazing person in my life.</p>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll down</span>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <!-- Story Timeline -->
+        <section class="story-section">
+            
+            <!-- Memory 1 -->
+            <div class="story-block">
+                <div class="story-image slide-right">
+                    <img src="Images/Smiles Under the Umbrella.jpeg" alt="Memory" loading="lazy">
+                </div>
+                <div class="story-text slide-left">
+                    <h2>That Beautiful Smile</h2>
+                    <p>Every time you smile, my whole world lights up. This is just the beginning of our amazing journey.</p>
+                </div>
+            </div>
+
+            <!-- Memory 2 -->
+            <div class="story-block reverse">
+                <div class="story-image slide-left">
+                    <img src="Images/Love.jpeg" alt="Memory" loading="lazy">
+                </div>
+                <div class="story-text slide-right">
+                    <h2>Together Forever</h2>
+                    <p>No matter where we go, being with you makes every moment unforgettable.</p>
+                </div>
+            </div>
+
+            <!-- Memory 3 -->
+            <div class="story-block">
+                <div class="story-image slide-right">
+                    <img src="Images/singel.jpeg" alt="Memory" loading="lazy">
+                </div>
+                <div class="story-text slide-left">
+                    <h2>Pure Joy</h2>
+                    <p>Your laugh is my favorite sound. I want to keep you smiling like this every single day.</p>
+                </div>
+            </div>
+            <!-- Memory Collage -->
+            <div class="story-block center-block fade-in">
+                <h2>A Lifetime of Memories</h2>
+                <div class="mini-gallery">
+                    <img src="Images/BD part.jpeg" loading="lazy">
+                    <img src="Images/Cake_Cutting.jpeg" loading="lazy">
+                    <img src="Images/BD Party.jpeg" loading="lazy">
+                    <img src="Images/stylesh.jpeg" loading="lazy" style="">
+                </div>
+            </div>
+
+            <!-- Cake Section -->
+            <div class="story-block center-block cake-block">
+                <div class="modern-cake fade-in" id="cake-wrapper">
+                    <img src="Images/Memories.jpeg" class="bg-cake-img" loading="lazy">
+                </div>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Crafted with endless love, for the one who holds my heart completely. ❤️</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
